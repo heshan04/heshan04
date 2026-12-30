@@ -7,15 +7,21 @@
   <a href="https://wa.link/qq5q4y"><img src="./assets/whatsapp.svg" alt="WhatsApp" width="126" /></a>
 </p>
 
-## ආයුබෝවන්! I’m Rasanjana 🇱🇰
+## ආයුබෝවන්! I’m Rasanjana Heshan
 
-Full-stack software engineer from **Kandy, Sri Lanka**, building under **[UZIOK](https://www.uziok.com/)**. I care about clean architecture, dependable backends, and fast interfaces that stay solid in real-world conditions.
+Full-stack software engineer based in **Kandy, Sri Lanka**, leading engineering under **[UZIOK](https://www.uziok.com/)**. Focused on building maintainable architectures, resilient backend services, and fast, thoughtfully crafted web interfaces.
+
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Rasanjana Heshan developer profile specification" width="936" />
+</p>
+
+## Engineering focus
 
 <p align="center">
   <img src="./assets/focus.svg" alt="Core engineering focus: Frontend Architecture, Backend & APIs, Data & Systems" width="936" />
 </p>
 
-## Tech stack
+## Technical stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,php,mysql,postgres,prisma,git&amp;theme=dark&amp;perline=11" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, PHP, MySQL, PostgreSQL, Prisma and Git" />
@@ -24,9 +30,9 @@ Full-stack software engineer from **Kandy, Sri Lanka**, building under **[UZIOK]
 | Layer | Technologies |
 | :--- | :--- |
 | **Frontend** | Next.js · React · JavaScript · TypeScript · Tailwind CSS |
-| **Backend** | Node.js · PHP · RESTful APIs |
+| **Backend** | Node.js · PHP · RESTful APIs · Auth &amp; Security |
 | **Data & ORM** | PostgreSQL · MySQL · Prisma |
-| **Workflow** | Git · GitHub Actions · CI Automation |
+| **Workflow** | Git · GitHub Actions · CI/CD Automation |
 
 ## Live GitHub analytics
 
@@ -44,13 +50,16 @@ Full-stack software engineer from **Kandy, Sri Lanka**, building under **[UZIOK]
   <img src="./assets/languages.svg" alt="Top programming languages across public repositories" width="936" />
 </p>
 
-<sub>Analytics refresh automatically twice a day via GitHub Actions.</sub>
+<p align="center">
+  <sub>Automated via GitHub Actions · Refreshed twice daily at 02:17 &amp; 14:17 UTC</sub>
+</p>
 
 ---
 
 <p align="center">
-  <strong>Always open to engineering conversations &amp; collaborations.</strong><br/>
-  <a href="https://www.linkedin.com/in/rasanjana-heshan-1763a3369/">LinkedIn ↗</a> ·
-  <a href="https://www.uziok.com/">Portfolio ↗</a> ·
+  <strong>Open to meaningful engineering conversations &amp; collaborations.</strong><br/><br/>
+  <a href="https://www.linkedin.com/in/rasanjana-heshan-1763a3369/">LinkedIn ↗</a> &nbsp;·&nbsp;
+  <a href="https://www.uziok.com/">Portfolio ↗</a> &nbsp;·&nbsp;
+  <a href="https://github.com/heshan04">GitHub ↗</a> &nbsp;·&nbsp;
   <a href="https://wa.link/qq5q4y">WhatsApp ↗</a>
 </p>

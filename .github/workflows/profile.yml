@@ -1,0 +1,40 @@
+name: Refresh profile
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - README.md
+      - .github/profile.py
+      - .github/workflows/profile.yml
+  schedule:
+    - cron: '17 2,14 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  activity:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build dynamic GitHub profile SVGs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 .github/profile.py
+      - name: Save updated analytics SVGs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/activity.svg assets/insights.svg assets/languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh GitHub profile analytics"
+            git push
+          fi

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="196" viewBox="0 0 936 196" role="img" aria-label="Currently exploring: AI Agents and Workflows, System Design, Cloud Architecture, Security Hardening">
+<title>Currently Exploring — Rasanjana Heshan</title>
+<defs>
+  <linearGradient id="expGlow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#d0060d" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#ff5060" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#d0060d" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="radarBg" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ff5060" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#0c0c11" stop-opacity="0"/>
+  </radialGradient>
+  <style>
+    .sweep { transform-origin: 832px 120px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .sweep { animation: spin 7s linear infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    }
+  </style>
+</defs>
+
+<!-- Outer container -->
+<rect x="0.5" y="0.5" width="935" height="195" rx="20" fill="#0c0c11" stroke="#252531"/>
+<rect x="180" y="0.5" width="576" height="2" fill="url(#expGlow)"/>
+
+<!-- Header -->
+<text x="30" y="32" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#b0b0c0">CURRENTLY EXPLORING</text>
+<text x="906" y="32" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7a7a8e">Active learning radar · 2026–2027</text>
+<path d="M28 46 H908" stroke="#252531" stroke-width="1"/>
+
+<!-- 2x2 topic tiles (left ~720px) -->
+<g transform="translate(30,62)">
+  <rect x="0" y="0" width="346" height="52" rx="12" fill="#12121a" stroke="#252531"/>
+  <circle cx="22" cy="26" r="4.5" fill="#ff5060"/>
+  <text x="38" y="24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#fafafa">AI Agents &amp; Workflows</text>
+  <text x="38" y="41" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8b8ba0">LLM tooling · Practical automation</text>
+</g>
+
+<g transform="translate(390,62)">
+  <rect x="0" y="0" width="346" height="52" rx="12" fill="#12121a" stroke="#252531"/>
+  <circle cx="22" cy="26" r="4.5" fill="#ff7580"/>
+  <text x="38" y="24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#fafafa">System Design</text>
+  <text x="38" y="41" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8b8ba0">Scalability · Resilient architecture</text>
+</g>
+
+<g transform="translate(30,126)">
+  <rect x="0" y="0" width="346" height="52" rx="12" fill="#12121a" stroke="#252531"/>
+  <circle cx="22" cy="26" r="4.5" fill="#c9c9d8"/>
+  <text x="38" y="24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#fafafa">Cloud Architecture</text>
+  <text x="38" y="41" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8b8ba0">Edge runtimes · CI/CD reliability</text>
+</g>
+
+<g transform="translate(390,126)">
+  <rect x="0" y="0" width="346" height="52" rx="12" fill="#12121a" stroke="#252531"/>
+  <circle cx="22" cy="26" r="4.5" fill="#ff5060"/>
+  <text x="38" y="24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#fafafa">Security Hardening</text>
+  <text x="38" y="41" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8b8ba0">Auth patterns · API protection</text>
+</g>
+
+<!-- Decorative animated radar on the right -->
+<g>
+  <circle cx="832" cy="120" r="56" fill="url(#radarBg)"/>
+  <circle cx="832" cy="120" r="52" fill="none" stroke="#2a2a38" stroke-width="1"/>
+  <circle cx="832" cy="120" r="35" fill="none" stroke="#2a2a38" stroke-width="1"/>
+  <circle cx="832" cy="120" r="18" fill="none" stroke="#3c1b25" stroke-width="1"/>
+  <path d="M776 120 H888 M832 64 V176" stroke="#22222e" stroke-width="1"/>
+  <g class="sweep">
+    <path d="M832 120 L832 68 A52 52 0 0 1 869 83 Z" fill="#ff5060" opacity="0.22"/>
+    <line x1="832" y1="120" x2="832" y2="68" stroke="#ff5060" stroke-width="1.5" opacity="0.85"/>
+  </g>
+  <circle cx="832" cy="120" r="3.5" fill="#ff5060"/>
+  <!-- Radar blips -->
+  <circle cx="852" cy="96" r="2.6" fill="#ff7580"/>
+  <circle cx="808" cy="106" r="2.2" fill="#fafafa" opacity="0.75"/>
+  <circle cx="848" cy="144" r="2.4" fill="#ff5060" opacity="0.9"/>
+</g>
+</svg>

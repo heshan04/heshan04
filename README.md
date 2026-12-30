@@ -57,6 +57,12 @@ As an independent developer, I work directly with clients throughout the develop
   <img src="./assets/stack.svg" alt="Technical stack matrix: Frontend, Backend, Data &amp; ORM, Workflow &amp; CI" width="936" />
 </p>
 
+## Currently exploring
+
+<p align="center">
+  <img src="./assets/exploring.svg" alt="Currently exploring: AI Agents &amp; Workflows, System Design, Cloud Architecture, Security Hardening" width="936" />
+</p>
+
 ## Live GitHub analytics
 
 <p align="center">
@@ -67,6 +73,10 @@ As an independent developer, I work directly with clients throughout the develop
 
 <p align="center">
   <img src="./assets/insights.svg" alt="GitHub metrics and weekly coding rhythm" width="936" />
+</p>
+
+<p align="center">
+  <img src="./assets/trend.svg" alt="12-month contribution trend sparkline" width="936" />
 </p>
 
 <p align="center">
@@ -92,7 +102,12 @@ As an independent developer, I work directly with clients throughout the develop
 ---
 
 <p align="center">
-  <strong>Open to meaningful engineering conversations &amp; collaborations.</strong><br/><br/>
+  <a href="https://www.uziok.com/">
+    <img src="./assets/footer.svg" alt="Let's build something meaningful — UZIOK" width="936" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/rasanjana-heshan-1763a3369/">LinkedIn ↗</a> &nbsp;·&nbsp;
   <a href="https://www.uziok.com/">Portfolio ↗</a> &nbsp;·&nbsp;
   <a href="https://github.com/heshan04">GitHub ↗</a> &nbsp;·&nbsp;

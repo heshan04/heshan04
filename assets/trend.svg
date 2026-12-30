@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="206" viewBox="0 0 936 206" role="img" aria-label="12-month contribution trend">
+<title>Monthly contribution trend — Waiting for the first GitHub Actions run</title>
+<defs>
+  <linearGradient id="trendArea" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff5060" stop-opacity="0.34"/>
+    <stop offset="100%" stop-color="#d0060d" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="trendLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#9e1326"/>
+    <stop offset="50%" stop-color="#ff5060"/>
+    <stop offset="100%" stop-color="#ff8577"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="935" height="205" rx="20" fill="#0c0c11" stroke="#252531"/>
+<text x="30" y="32" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#b0b0c0">MONTHLY TREND</text>
+<text x="906" y="32" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7a7a8e">Waiting for the first GitHub Actions run</text>
+<path d="M28 46 H908" stroke="#252531" stroke-width="1"/>
+<path d="M52 158.0 H884" stroke="#1c1c28" stroke-width="1"/>
+<path d="M52 117.0 H884" stroke="#1c1c28" stroke-width="1"/>
+<path d="M52 76.0 H884" stroke="#1c1c28" stroke-width="1"/>
+<text x="468" y="122" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" fill="#7a7a8e">12-month contribution sparkline populates automatically on the first GitHub Actions run.</text>
+</svg>

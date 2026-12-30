@@ -454,6 +454,113 @@ def render_languages(data: dict | None = None) -> str:
     return '\n'.join(out)
 
 
+def render_trend(data: dict | None = None) -> str:
+    ready = data is not None
+    if ready:
+        end: date = data['end']
+        counts = data['counts']
+        # Build exact trailing 12 calendar months ending with end's month
+        months: list[tuple[int, int]] = []
+        y, m = end.year, end.month
+        for _ in range(12):
+            months.append((y, m))
+            m -= 1
+            if m == 0:
+                m = 12
+                y -= 1
+        months.reverse()
+        monthly_totals = [0] * 12
+        month_index = {ym: idx for idx, ym in enumerate(months)}
+        for d, count in counts.items():
+            idx = month_index.get((d.year, d.month))
+            if idx is not None:
+                monthly_totals[idx] += count
+        month_labels = [date(yr, mo, 1).strftime('%b') for yr, mo in months]
+        peak_val = max(monthly_totals) if any(monthly_totals) else 1
+        peak_idx = max(range(12), key=lambda i: monthly_totals[i])
+        avg_val = sum(monthly_totals) / 12.0
+        note = f'Peak: {month_labels[peak_idx]} ({monthly_totals[peak_idx]})  ·  Avg: {avg_val:.1f}/mo'
+    else:
+        monthly_totals = [0] * 12
+        month_labels = [''] * 12
+        peak_val = 1
+        peak_idx = -1
+        note = 'Waiting for the first GitHub Actions run'
+
+    out = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="936" height="206" viewBox="0 0 936 206" role="img" aria-label="12-month contribution trend">',
+        f'<title>Monthly contribution trend — {escape(note)}</title>',
+        '<defs>',
+        '  <linearGradient id="trendArea" x1="0" y1="0" x2="0" y2="1">',
+        '    <stop offset="0%" stop-color="#ff5060" stop-opacity="0.34"/>',
+        '    <stop offset="100%" stop-color="#d0060d" stop-opacity="0.02"/>',
+        '  </linearGradient>',
+        '  <linearGradient id="trendLine" x1="0" y1="0" x2="1" y2="0">',
+        '    <stop offset="0%" stop-color="#9e1326"/>',
+        '    <stop offset="50%" stop-color="#ff5060"/>',
+        '    <stop offset="100%" stop-color="#ff8577"/>',
+        '  </linearGradient>',
+        '</defs>',
+        f'<rect x="0.5" y="0.5" width="935" height="205" rx="20" fill="{CARD_BG}" stroke="{BORDER}"/>',
+        f'<text x="30" y="32" font-family="{FONT_MONO}" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="{TEXT_MUTED}">MONTHLY TREND</text>',
+        f'<text x="906" y="32" text-anchor="end" font-family="{FONT_MONO}" font-size="11" fill="{TEXT_DIM}">{escape(note)}</text>',
+        f'<path d="M28 46 H908" stroke="{BORDER}" stroke-width="1"/>',
+    ]
+
+    x_left, x_right = 52.0, 884.0
+    y_top, y_base = 76.0, 158.0
+    chart_h = y_base - y_top
+    step_x = (x_right - x_left) / 11.0
+
+    # Subtle horizontal gridlines
+    for frac in (0.0, 0.5, 1.0):
+        gy = y_base - frac * chart_h
+        out.append(f'<path d="M{x_left:.0f} {gy:.1f} H{x_right:.0f}" stroke="#1c1c28" stroke-width="1"/>')
+
+    if ready:
+        pts = [
+            (
+                x_left + i * step_x,
+                y_base - (val / peak_val) * chart_h if peak_val > 0 else y_base,
+            )
+            for i, val in enumerate(monthly_totals)
+        ]
+        # Smooth cubic path between points
+        line_d = f'M{pts[0][0]:.2f},{pts[0][1]:.2f}'
+        for i in range(1, len(pts)):
+            cx = (pts[i - 1][0] + pts[i][0]) / 2.0
+            line_d += f' C{cx:.2f},{pts[i - 1][1]:.2f} {cx:.2f},{pts[i][1]:.2f} {pts[i][0]:.2f},{pts[i][1]:.2f}'
+        area_d = f'{line_d} L{pts[-1][0]:.2f},{y_base:.2f} L{pts[0][0]:.2f},{y_base:.2f} Z'
+
+        out.append(f'<path d="{area_d}" fill="url(#trendArea)"/>')
+        out.append(f'<path d="{line_d}" fill="none" stroke="url(#trendLine)" stroke-width="2.6" stroke-linecap="round"/>')
+
+        for i, ((px, py), val, lbl) in enumerate(zip(pts, monthly_totals, month_labels)):
+            is_peak = i == peak_idx and val > 0
+            r = 5.2 if is_peak else 3.4
+            fill = '#fafafa' if is_peak else '#ff5060'
+            if is_peak:
+                out.append(f'<circle cx="{px:.2f}" cy="{py:.2f}" r="9" fill="#ff5060" opacity="0.22"/>')
+            out.append(f'<circle cx="{px:.2f}" cy="{py:.2f}" r="{r}" fill="{fill}" stroke="{CARD_BG}" stroke-width="1.5"/>')
+            out.append(
+                f'<text x="{px:.2f}" y="{py - 10:.1f}" text-anchor="middle" '
+                f'font-family="{FONT_MONO}" font-size="10.2" fill="{TEXT_MAIN if is_peak else TEXT_DIM}">{val}</text>'
+            )
+            out.append(
+                f'<text x="{px:.2f}" y="{y_base + 24:.1f}" text-anchor="middle" '
+                f'font-family="{FONT_MONO}" font-size="11" font-weight="{"bold" if is_peak else "normal"}" '
+                f'fill="{CRIMSON if is_peak else TEXT_MUTED}">{lbl}</text>'
+            )
+    else:
+        out.append(
+            f'<text x="468" y="122" text-anchor="middle" font-family="{FONT_MONO}" font-size="13" fill="{TEXT_DIM}">'
+            '12-month contribution sparkline populates automatically on the first GitHub Actions run.</text>'
+        )
+
+    out.append('</svg>')
+    return '\n'.join(out)
+
+
 def write_svg(path: Path, svg: str) -> None:
     ElementTree.fromstring(svg)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -465,6 +572,7 @@ def main() -> None:
     assets = Path('assets')
     write_svg(assets / 'activity.svg', render_activity(data))
     write_svg(assets / 'insights.svg', render_insights(data))
+    write_svg(assets / 'trend.svg', render_trend(data))
     write_svg(assets / 'languages.svg', render_languages(data))
 
 

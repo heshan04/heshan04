@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="196" viewBox="0 0 936 196" role="img" aria-label="How I build products: Discover, Architect, Build, Launch, Iterate">
+<title>Engineering Workflow — Rasanjana Heshan</title>
+<defs>
+  <linearGradient id="wfGlow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#d0060d" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#ff5060" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#d0060d" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="pipeLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4e1824"/>
+    <stop offset="50%" stop-color="#ff5060"/>
+    <stop offset="100%" stop-color="#d0060d"/>
+  </linearGradient>
+</defs>
+
+<!-- Outer container -->
+<rect x="0.5" y="0.5" width="935" height="195" rx="20" fill="#0c0c11" stroke="#252531"/>
+<rect x="180" y="0.5" width="576" height="2" fill="url(#wfGlow)"/>
+
+<!-- Header -->
+<text x="30" y="32" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#b0b0c0">HOW I BUILD PRODUCTS</text>
+<text x="906" y="32" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7a7a8e">End-to-end delivery lifecycle</text>
+<path d="M28 46 H908" stroke="#252531" stroke-width="1"/>
+
+<!-- Connector pipeline behind cards -->
+<path d="M110 116 H826" stroke="url(#pipeLine)" stroke-width="2" stroke-dasharray="5 5" opacity="0.7"/>
+
+<!-- Stage 01: Discover -->
+<g transform="translate(30,66)">
+  <rect x="0" y="0" width="164" height="106" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="16" y="14" width="32" height="20" rx="10" fill="#1d121a" stroke="#4c1f2b"/>
+  <text x="32" y="28" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="bold" fill="#ff6a76">01</text>
+  <text x="16" y="59" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" fill="#fafafa">Discover</text>
+  <text x="16" y="79" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#9a9aaf">Ideas, goals &amp;</text>
+  <text x="16" y="94" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#9a9aaf">user problems</text>
+</g>
+
+<!-- Stage 02: Architect -->
+<g transform="translate(208,66)">
+  <rect x="0" y="0" width="164" height="106" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="16" y="14" width="32" height="20" rx="10" fill="#1d121a" stroke="#4c1f2b"/>
+  <text x="32" y="28" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="bold" fill="#ff6a76">02</text>
+  <text x="16" y="59" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" fill="#fafafa">Architect</text>
+  <text x="16" y="79" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#9a9aaf">Systems, UX &amp;</text>
+  <text x="16" y="94" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#9a9aaf">data modeling</text>
+</g>
+
+<!-- Stage 03: Build -->
+<g transform="translate(386,66)">
+  <rect x="0" y="0" width="164" height="106" rx="14" fill="#12121a" stroke="#4a202b"/>
+  <rect x="16" y="14" width="32" height="20" rx="10" fill="#2b121b" stroke="#ff5060" stroke-opacity="0.5"/>
+  <text x="32" y="28" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="bold" fill="#ff7580">03</text>
+  <text x="16" y="59" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" fill="#fafafa">Build</text>
+  <text x="16" y="79" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#b4b4c6">Clean full-stack</text>
+  <text x="16" y="94" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#b4b4c6">engineering</text>
+</g>
+
+<!-- Stage 04: Launch -->
+<g transform="translate(564,66)">
+  <rect x="0" y="0" width="164" height="106" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="16" y="14" width="32" height="20" rx="10" fill="#1d121a" stroke="#4c1f2b"/>
+  <text x="32" y="28" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="bold" fill="#ff6a76">04</text>
+  <text x="16" y="59" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" fill="#fafafa">Launch</text>
+  <text x="16" y="79" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#9a9aaf">Security checks</text>
+  <text x="16" y="94" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#9a9aaf">&amp; deployment</text>
+</g>
+
+<!-- Stage 05: Iterate -->
+<g transform="translate(742,66)">
+  <rect x="0" y="0" width="164" height="106" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="16" y="14" width="32" height="20" rx="10" fill="#1d121a" stroke="#4c1f2b"/>
+  <text x="32" y="28" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="bold" fill="#ff6a76">05</text>
+  <text x="16" y="59" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" fill="#fafafa">Iterate</text>
+  <text x="16" y="79" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#9a9aaf">Measure, refine</text>
+  <text x="16" y="94" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#9a9aaf">&amp; scale smoothly</text>
+</g>
+
+<!-- Arrow chevrons between cards -->
+<g fill="none" stroke="#ff5060" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M199 114l4 5-4 5"/>
+  <path d="M377 114l4 5-4 5"/>
+  <path d="M555 114l4 5-4 5"/>
+  <path d="M733 114l4 5-4 5"/>
+</g>
+</svg>

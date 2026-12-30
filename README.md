@@ -7,6 +7,14 @@
   <a href="https://wa.link/qq5q4y"><img src="./assets/whatsapp.svg" alt="WhatsApp" width="126" /></a>
 </p>
 
+<p align="center">
+  <img src="./assets/highlights.svg" alt="Developer snapshot: Full-Stack Engineer, UZIOK, Kandy Sri Lanka, Open to work" width="936" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=heshan04&amp;label=PROFILE%20VIEWS&amp;color=d0060d&amp;labelColor=0c0c11&amp;style=for-the-badge" alt="Profile views" height="24" />
+</p>
+
 ## ආයුබෝවන්! I’m Rasanjana Heshan
 
 I'm a software engineer passionate about transforming ideas into powerful digital products. Through **[UZIOK](https://www.uziok.com/)**, I design and develop modern websites, scalable SaaS platforms, AI-powered applications, and custom software solutions.
@@ -27,6 +35,18 @@ As an independent developer, I work directly with clients throughout the develop
   <img src="./assets/focus.svg" alt="My Engineering Focus: Full-Stack Engineering, Scalable SaaS Systems, AI &amp; Automation, Security &amp; Performance" width="936" />
 </p>
 
+## How I build products
+
+<p align="center">
+  <img src="./assets/workflow.svg" alt="Product delivery workflow: Discover, Architect, Build, Launch, Iterate" width="936" />
+</p>
+
+## Engineering standards
+
+<p align="center">
+  <img src="./assets/values.svg" alt="Engineering standards: Clean Architecture, Production Reliability, Real-World Value" width="936" />
+</p>
+
 ## Technical stack
 
 <p align="center">
@@ -34,7 +54,7 @@ As an independent developer, I work directly with clients throughout the develop
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Technical stack matrix: Frontend, Backend, Data & ORM, Workflow & CI" width="936" />
+  <img src="./assets/stack.svg" alt="Technical stack matrix: Frontend, Backend, Data &amp; ORM, Workflow &amp; CI" width="936" />
 </p>
 
 ## Live GitHub analytics
@@ -56,6 +76,18 @@ As an independent developer, I work directly with clients throughout the develop
 <p align="center">
   <sub>Automated via GitHub Actions · Refreshed twice daily at 02:17 &amp; 14:17 UTC</sub>
 </p>
+
+<details>
+<summary><strong>How we can work together</strong></summary>
+
+<br/>
+
+- **End-to-end builds** — From initial concept and system architecture through launch and iteration.
+- **Direct collaboration** — Working directly together with clear milestones, fast feedback loops, and clean handoffs.
+- **SaaS, Web & AI systems** — Tailored engineering for modern web apps, dashboards, integrations, and automation workflows.
+- **Best way to reach out** — Send a quick message on [WhatsApp ↗](https://wa.link/qq5q4y), connect on [LinkedIn ↗](https://www.linkedin.com/in/rasanjana-heshan-1763a3369/), or visit [UZIOK ↗](https://www.uziok.com/).
+
+</details>
 
 ---
 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="134" viewBox="0 0 936 134" role="img" aria-label="Engineering standards: Clean Architecture, Production Reliability, User-Centered Speed">
+<title>Engineering Standards — Rasanjana Heshan</title>
+<defs>
+  <linearGradient id="valBar" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#ff5060"/>
+    <stop offset="100%" stop-color="#d0060d" stop-opacity="0.25"/>
+  </linearGradient>
+</defs>
+
+<!-- Pillar 1 -->
+<g>
+  <rect x="0.5" y="0.5" width="298" height="133" rx="16" fill="#0c0c11" stroke="#252531"/>
+  <rect x="20" y="1" width="82" height="2.5" rx="1.25" fill="url(#valBar)"/>
+  <text x="22" y="34" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.4" fill="#ff6a76">PRINCIPLE 01</text>
+  <text x="22" y="61" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#fafafa">Clean Architecture</text>
+  <text x="22" y="86" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#9a9aaf">Modular, readable codebases</text>
+  <text x="22" y="103" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#9a9aaf">designed to evolve cleanly.</text>
+</g>
+
+<!-- Pillar 2 -->
+<g transform="translate(319,0)">
+  <rect x="0.5" y="0.5" width="298" height="133" rx="16" fill="#0c0c11" stroke="#252531"/>
+  <rect x="20" y="1" width="82" height="2.5" rx="1.25" fill="url(#valBar)"/>
+  <text x="22" y="34" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.4" fill="#ff6a76">PRINCIPLE 02</text>
+  <text x="22" y="61" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#fafafa">Production Reliability</text>
+  <text x="22" y="86" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#9a9aaf">Secure defaults, predictable</text>
+  <text x="22" y="103" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#9a9aaf">APIs, and solid error handling.</text>
+</g>
+
+<!-- Pillar 3 -->
+<g transform="translate(638,0)">
+  <rect x="0.5" y="0.5" width="298" height="133" rx="16" fill="#0c0c11" stroke="#252531"/>
+  <rect x="20" y="1" width="82" height="2.5" rx="1.25" fill="url(#valBar)"/>
+  <text x="22" y="34" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.4" fill="#ff6a76">PRINCIPLE 03</text>
+  <text x="22" y="61" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#fafafa">Real-World Value</text>
+  <text x="22" y="86" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#9a9aaf">Fast, thoughtful products that</text>
+  <text x="22" y="103" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#9a9aaf">solve real user problems.</text>
+</g>
+</svg>

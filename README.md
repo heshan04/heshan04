@@ -24,15 +24,8 @@ Full-stack software engineer based in **Kandy, Sri Lanka**, leading engineering 
 ## Technical stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,php,mysql,postgres,prisma,git&amp;theme=dark&amp;perline=11" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, PHP, MySQL, PostgreSQL, Prisma and Git" />
+  <img src="./assets/stack.svg" alt="Technical stack matrix: Frontend, Backend, Data & ORM, Workflow & CI" width="936" />
 </p>
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Frontend** | Next.js · React · JavaScript · TypeScript · Tailwind CSS |
-| **Backend** | Node.js · PHP · RESTful APIs · Auth &amp; Security |
-| **Data & ORM** | PostgreSQL · MySQL · Prisma |
-| **Workflow** | Git · GitHub Actions · CI/CD Automation |
 
 ## Live GitHub analytics
 

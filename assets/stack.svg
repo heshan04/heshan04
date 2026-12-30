@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="332" viewBox="0 0 936 332" role="img" aria-label="Technical stack across Frontend, Backend, Data and ORM, and Workflow and CI">
+<title>Technical Stack — Rasanjana Heshan</title>
+<defs>
+  <linearGradient id="stackGlow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#d0060d" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#ff5060" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#d0060d" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="barAccent" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff6a76"/>
+    <stop offset="100%" stop-color="#d0060d"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="935" height="331" rx="20" fill="#0c0c11" stroke="#252531"/>
+<rect x="180" y="0.5" width="576" height="2" fill="url(#stackGlow)"/>
+<text x="30" y="32" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#b0b0c0">TECHNICAL STACK</text>
+<text x="906" y="32" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7a7a8e">Full-stack production matrix</text>
+<path d="M28 46 H908" stroke="#252531" stroke-width="1"/>
+<g transform="translate(30,62)">
+  <rect x="0" y="0" width="431" height="118" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="0" y="18" width="3" height="28" rx="1.5" fill="url(#barAccent)"/>
+  <rect x="16" y="14" width="32" height="32" rx="9" fill="#19131b" stroke="#3c1b25"/>
+  <g transform="translate(22,20)" fill="none" stroke="#ff5060" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M2 7.5h16M7 12l-2 2 2 2M13 12l2 2-2 2"/></g>
+  <text x="60" y="27" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="bold" letter-spacing="1.2" fill="#fafafa">FRONTEND</text>
+  <text x="60" y="43" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#7a7a8e">Interfaces &amp; UI Systems</text>
+  <text x="415" y="27" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5d5d72">01</text>
+  <rect x="16" y="60" width="84" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="28" cy="71.5" r="3" fill="#ff5060"/>
+  <text x="38" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">Next.js</text>
+  <rect x="108" y="60" width="70" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="120" cy="71.5" r="3" fill="#ff7580"/>
+  <text x="130" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">React</text>
+  <rect x="186" y="60" width="105" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="198" cy="71.5" r="3" fill="#ff5060"/>
+  <text x="208" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">TypeScript</text>
+  <rect x="299" y="60" width="105" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="311" cy="71.5" r="3" fill="#c9c9d8"/>
+  <text x="321" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">JavaScript</text>
+  <rect x="16" y="89" width="119" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="28" cy="100.5" r="3" fill="#ff7580"/>
+  <text x="38" y="104.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">Tailwind CSS</text>
+</g>
+<g transform="translate(475,62)">
+  <rect x="0" y="0" width="431" height="118" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="0" y="18" width="3" height="28" rx="1.5" fill="url(#barAccent)"/>
+  <rect x="16" y="14" width="32" height="32" rx="9" fill="#19131b" stroke="#3c1b25"/>
+  <g transform="translate(22,20)" fill="none" stroke="#ff5060" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="16" height="5" rx="1.5"/><rect x="2" y="12" width="16" height="5" rx="1.5"/><circle cx="5.5" cy="5.5" r="0.8" fill="#ff5060" stroke="none"/><circle cx="5.5" cy="14.5" r="0.8" fill="#ff5060" stroke="none"/><path d="M9 5.5h6M9 14.5h6"/></g>
+  <text x="60" y="27" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="bold" letter-spacing="1.2" fill="#fafafa">BACKEND</text>
+  <text x="60" y="43" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#7a7a8e">Services &amp; API Layer</text>
+  <text x="415" y="27" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5d5d72">02</text>
+  <rect x="16" y="60" width="84" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="28" cy="71.5" r="3" fill="#ff5060"/>
+  <text x="38" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">Node.js</text>
+  <rect x="108" y="60" width="55" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="120" cy="71.5" r="3" fill="#c9c9d8"/>
+  <text x="130" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">PHP</text>
+  <rect x="171" y="60" width="119" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="183" cy="71.5" r="3" fill="#ff7580"/>
+  <text x="193" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">RESTful APIs</text>
+  <rect x="16" y="89" width="140" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="28" cy="100.5" r="3" fill="#c9c9d8"/>
+  <text x="38" y="104.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">Auth &amp; Security</text>
+</g>
+<g transform="translate(30,194)">
+  <rect x="0" y="0" width="431" height="118" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="0" y="18" width="3" height="28" rx="1.5" fill="url(#barAccent)"/>
+  <rect x="16" y="14" width="32" height="32" rx="9" fill="#19131b" stroke="#3c1b25"/>
+  <g transform="translate(22,20)" fill="none" stroke="#ff5060" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="10" cy="4.5" rx="7" ry="2.5"/><path d="M3 4.5v5c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-5"/><path d="M3 9.5v5c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-5"/></g>
+  <text x="60" y="27" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="bold" letter-spacing="1.2" fill="#fafafa">DATA &amp; ORM</text>
+  <text x="60" y="43" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#7a7a8e">Persistence &amp; Modeling</text>
+  <text x="415" y="27" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5d5d72">03</text>
+  <rect x="16" y="60" width="105" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="28" cy="71.5" r="3" fill="#ff5060"/>
+  <text x="38" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">PostgreSQL</text>
+  <rect x="129" y="60" width="70" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="141" cy="71.5" r="3" fill="#ff7580"/>
+  <text x="151" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">MySQL</text>
+  <rect x="207" y="60" width="77" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="219" cy="71.5" r="3" fill="#ff5060"/>
+  <text x="229" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">Prisma</text>
+  <rect x="16" y="89" width="126" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="28" cy="100.5" r="3" fill="#c9c9d8"/>
+  <text x="38" y="104.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">Schema Design</text>
+</g>
+<g transform="translate(475,194)">
+  <rect x="0" y="0" width="431" height="118" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="0" y="18" width="3" height="28" rx="1.5" fill="url(#barAccent)"/>
+  <rect x="16" y="14" width="32" height="32" rx="9" fill="#19131b" stroke="#3c1b25"/>
+  <g transform="translate(22,20)" fill="none" stroke="#ff5060" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="5" r="2.2"/><circle cx="5" cy="15" r="2.2"/><circle cx="15" cy="10" r="2.2"/><path d="M5 7.2v5.6M7.2 5C10.5 5 11.5 7.5 13 8.8M7.2 15C10.5 15 11.5 12.5 13 11.2"/></g>
+  <text x="60" y="27" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="bold" letter-spacing="1.2" fill="#fafafa">WORKFLOW &amp; CI</text>
+  <text x="60" y="43" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#7a7a8e">Delivery &amp; Automation</text>
+  <text x="415" y="27" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5d5d72">04</text>
+  <rect x="16" y="60" width="55" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="28" cy="71.5" r="3" fill="#ff5060"/>
+  <text x="38" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">Git</text>
+  <rect x="79" y="60" width="133" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="91" cy="71.5" r="3" fill="#ff7580"/>
+  <text x="101" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">GitHub Actions</text>
+  <rect x="220" y="60" width="140" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="232" cy="71.5" r="3" fill="#c9c9d8"/>
+  <text x="242" y="75.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">CI/CD Pipelines</text>
+  <rect x="16" y="89" width="105" height="23" rx="11.5" fill="#181823" stroke="#2a2a38"/>
+  <circle cx="28" cy="100.5" r="3" fill="#ff7580"/>
+  <text x="38" y="104.2" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e5e5ef">Automation</text>
+</g>
+</svg>

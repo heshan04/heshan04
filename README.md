@@ -9,7 +9,13 @@
 
 ## ආයුබෝවන්! I’m Rasanjana Heshan
 
-Full-stack software engineer based in **Kandy, Sri Lanka**, leading engineering under **[UZIOK](https://www.uziok.com/)**. Focused on building maintainable architectures, resilient backend services, and fast, thoughtfully crafted web interfaces.
+I'm a software engineer passionate about transforming ideas into powerful digital products. Through **[UZIOK](https://www.uziok.com/)**, I design and develop modern websites, scalable SaaS platforms, AI-powered applications, and custom software solutions.
+
+My approach combines thoughtful design, modern technologies, and practical engineering to create digital experiences that solve real problems.
+
+As an independent developer, I work directly with clients throughout the development process - from understanding their ideas and planning solutions to building, launching, and improving their products.
+
+> “I believe great software isn't just about writing code. It's about creating meaningful solutions that deliver real value.”
 
 <p align="center">
   <img src="./assets/terminal.svg" alt="Rasanjana Heshan developer profile specification" width="936" />

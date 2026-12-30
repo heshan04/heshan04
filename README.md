@@ -15,10 +15,10 @@ Full-stack software engineer based in **Kandy, Sri Lanka**, leading engineering 
   <img src="./assets/terminal.svg" alt="Rasanjana Heshan developer profile specification" width="936" />
 </p>
 
-## Engineering focus
+## My engineering focus
 
 <p align="center">
-  <img src="./assets/focus.svg" alt="Core engineering focus: Frontend Architecture, Backend & APIs, Data & Systems" width="936" />
+  <img src="./assets/focus.svg" alt="My Engineering Focus: Full-Stack Engineering, Scalable SaaS Systems, AI &amp; Automation, Security &amp; Performance" width="936" />
 </p>
 
 ## Technical stack

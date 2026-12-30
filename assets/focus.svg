@@ -1,61 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="936" height="168" viewBox="0 0 936 168" role="img" aria-label="Core engineering focus areas">
-<title>Core Engineering Focus — Frontend Architecture, Backend &amp; APIs, Data &amp; Systems</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="292" viewBox="0 0 936 292" role="img" aria-label="My Engineering Focus: Full-Stack Engineering, Scalable SaaS Systems, AI and Automation, Security and Performance">
+<title>My Engineering Focus — Rasanjana Heshan</title>
 <defs>
-  <linearGradient id="topGlow" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#ff5060"/>
-    <stop offset="100%" stop-color="#d0060d" stop-opacity="0.25"/>
+  <linearGradient id="focusGlow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#d0060d" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#ff5060" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#d0060d" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="cardAccent" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff6a76"/>
+    <stop offset="100%" stop-color="#d0060d"/>
   </linearGradient>
 </defs>
 
-<!-- Card 1: Frontend Architecture -->
-<g>
-  <rect x="0.5" y="0.5" width="298" height="167" rx="18" fill="#0c0c11" stroke="#252531"/>
-  <rect x="20" y="1" width="96" height="2.5" rx="1.25" fill="url(#topGlow)"/>
-  <rect x="22" y="24" width="36" height="36" rx="10" fill="#18121a" stroke="#421c27"/>
-  <g transform="translate(30,32)" fill="none" stroke="#ff5060" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<!-- Outer container -->
+<rect x="0.5" y="0.5" width="935" height="291" rx="20" fill="#0c0c11" stroke="#252531"/>
+<rect x="180" y="0.5" width="576" height="2" fill="url(#focusGlow)"/>
+
+<!-- Header -->
+<text x="30" y="32" font-family="Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="bold" letter-spacing="1.8" fill="#b0b0c0">MY ENGINEERING FOCUS</text>
+<text x="906" y="32" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7a7a8e">4 core pillars</text>
+<path d="M28 46 H908" stroke="#252531" stroke-width="1"/>
+
+<!-- Card 01: Full-Stack Engineering -->
+<g transform="translate(30,62)">
+  <rect x="0" y="0" width="431" height="98" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="0" y="18" width="3" height="28" rx="1.5" fill="url(#cardAccent)"/>
+  <rect x="18" y="20" width="36" height="36" rx="10" fill="#19131b" stroke="#3c1b25"/>
+  <g transform="translate(26,28)" fill="none" stroke="#ff5060" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
     <rect x="2" y="3" width="16" height="14" rx="2"/>
     <path d="M2 7.5h16M7 12l-2 2 2 2M13 12l2 2-2 2"/>
   </g>
-  <text x="272" y="46" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6b6b7f">01</text>
-  <text x="22" y="90" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#fafafa">Frontend Architecture</text>
-  <text x="22" y="114" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#a8a8ba">Responsive, accessible UIs built for</text>
-  <text x="22" y="131" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#a8a8ba">speed with clean component systems.</text>
-  <text x="22" y="151" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#ff6a76">Next.js · React · Tailwind</text>
+  <text x="411" y="27" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5d5d72">01</text>
+  <text x="68" y="38" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#fafafa">Full-Stack Engineering</text>
+  <text x="68" y="61" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a8a8ba">Modern web applications and custom software.</text>
+  <rect x="68" y="75" width="34" height="2.5" rx="1.25" fill="#ff5060" opacity="0.75"/>
 </g>
 
-<!-- Card 2: Backend & APIs -->
-<g transform="translate(319,0)">
-  <rect x="0.5" y="0.5" width="298" height="167" rx="18" fill="#0c0c11" stroke="#252531"/>
-  <rect x="20" y="1" width="96" height="2.5" rx="1.25" fill="url(#topGlow)"/>
-  <rect x="22" y="24" width="36" height="36" rx="10" fill="#18121a" stroke="#421c27"/>
-  <g transform="translate(30,32)" fill="none" stroke="#ff5060" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="2" y="3" width="16" height="5" rx="1.5"/>
-    <rect x="2" y="12" width="16" height="5" rx="1.5"/>
-    <circle cx="5.5" cy="5.5" r="0.8" fill="#ff5060" stroke="none"/>
-    <circle cx="5.5" cy="14.5" r="0.8" fill="#ff5060" stroke="none"/>
-    <path d="M9 5.5h6M9 14.5h6"/>
+<!-- Card 02: Scalable SaaS Systems -->
+<g transform="translate(475,62)">
+  <rect x="0" y="0" width="431" height="98" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="0" y="18" width="3" height="28" rx="1.5" fill="url(#cardAccent)"/>
+  <rect x="18" y="20" width="36" height="36" rx="10" fill="#19131b" stroke="#3c1b25"/>
+  <g transform="translate(26,28)" fill="none" stroke="#ff5060" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 2.5L2.5 6.5L10 10.5L17.5 6.5Z"/>
+    <path d="M2.5 10.5L10 14.5L17.5 10.5"/>
+    <path d="M2.5 14.5L10 18.5L17.5 14.5"/>
   </g>
-  <text x="272" y="46" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6b6b7f">02</text>
-  <text x="22" y="90" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#fafafa">Backend &amp; APIs</text>
-  <text x="22" y="114" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#a8a8ba">Reliable server logic, RESTful APIs,</text>
-  <text x="22" y="131" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#a8a8ba">authentication, and integration flows.</text>
-  <text x="22" y="151" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#ff6a76">Node.js · PHP · REST</text>
+  <text x="411" y="27" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5d5d72">02</text>
+  <text x="68" y="38" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#fafafa">Scalable SaaS Systems</text>
+  <text x="68" y="61" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a8a8ba">Product architecture, dashboards and integrations.</text>
+  <rect x="68" y="75" width="34" height="2.5" rx="1.25" fill="#ff5060" opacity="0.75"/>
 </g>
 
-<!-- Card 3: Data & Systems -->
-<g transform="translate(638,0)">
-  <rect x="0.5" y="0.5" width="298" height="167" rx="18" fill="#0c0c11" stroke="#252531"/>
-  <rect x="20" y="1" width="96" height="2.5" rx="1.25" fill="url(#topGlow)"/>
-  <rect x="22" y="24" width="36" height="36" rx="10" fill="#18121a" stroke="#421c27"/>
-  <g transform="translate(30,32)" fill="none" stroke="#ff5060" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <ellipse cx="10" cy="4.5" rx="7" ry="2.5"/>
-    <path d="M3 4.5v5c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-5"/>
-    <path d="M3 9.5v5c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-5"/>
+<!-- Card 03: AI & Automation -->
+<g transform="translate(30,174)">
+  <rect x="0" y="0" width="431" height="98" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="0" y="18" width="3" height="28" rx="1.5" fill="url(#cardAccent)"/>
+  <rect x="18" y="20" width="36" height="36" rx="10" fill="#19131b" stroke="#3c1b25"/>
+  <g transform="translate(26,28)" fill="none" stroke="#ff5060" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 2l1.8 5.2L17 9l-5.2 1.8L10 16l-1.8-5.2L3 9l5.2-1.8Z"/>
+    <circle cx="16.5" cy="15.5" r="1.4" fill="#ff5060" stroke="none"/>
   </g>
-  <text x="272" y="46" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6b6b7f">03</text>
-  <text x="22" y="90" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#fafafa">Data &amp; Systems</text>
-  <text x="22" y="114" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#a8a8ba">Well-modeled relational schemas,</text>
-  <text x="22" y="131" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#a8a8ba">type-safe queries, and resilient state.</text>
-  <text x="22" y="151" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#ff6a76">PostgreSQL · MySQL · Prisma</text>
+  <text x="411" y="27" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5d5d72">03</text>
+  <text x="68" y="38" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#fafafa">AI &amp; Automation</text>
+  <text x="68" y="61" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a8a8ba">Intelligent features and practical workflows.</text>
+  <rect x="68" y="75" width="34" height="2.5" rx="1.25" fill="#ff5060" opacity="0.75"/>
+</g>
+
+<!-- Card 04: Security & Performance -->
+<g transform="translate(475,174)">
+  <rect x="0" y="0" width="431" height="98" rx="14" fill="#12121a" stroke="#252531"/>
+  <rect x="0" y="18" width="3" height="28" rx="1.5" fill="url(#cardAccent)"/>
+  <rect x="18" y="20" width="36" height="36" rx="10" fill="#19131b" stroke="#3c1b25"/>
+  <g transform="translate(26,28)" fill="none" stroke="#ff5060" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 2.5L4 5v4.8c0 3.7 2.6 6.8 6 7.7 3.4-.9 6-4 6-7.7V5Z"/>
+    <path d="M7.5 10.2l1.8 1.8 3.4-3.6"/>
+  </g>
+  <text x="411" y="27" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#5d5d72">04</text>
+  <text x="68" y="38" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#fafafa">Security &amp; Performance</text>
+  <text x="68" y="61" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a8a8ba">Secure development and optimized experiences.</text>
+  <rect x="68" y="75" width="34" height="2.5" rx="1.25" fill="#ff5060" opacity="0.75"/>
 </g>
 </svg>
